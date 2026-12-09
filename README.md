@@ -79,7 +79,7 @@ it-ticket-manager/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/it-ticket-manager.git
+git clone https://github.com/Gunjan1201/it-ticket-manager.git
 cd it-ticket-manager
 ```
 
